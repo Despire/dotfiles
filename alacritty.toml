@@ -1,50 +1,54 @@
 [env]
 term = "xterm-256color"
 
-# Colors (acme) - modified.
+# Colors (summerfruit256) - modified.
 # Default colors
 [colors.primary]
-background =  '#ffffdd'
-foreground =  '#000000'
+background = '#ffffff'
+foreground = '#000000'
+bright_foreground = '#000000'
+
+[colors.cursor]
+text = '#ffffff'
+cursor = '#000000'
 
 [colors.bright]
-black = "#002b36"
-blue = "#839496"
-cyan = "#93a1a1"
-green = "#586e75"
-magenta = "#6c71c4"
-red = "#cb4b16"
-white = "#fdf6e3"
-yellow = "#657b83"
+black = "#70796b"
+blue = "#00bdec"
+cyan = "#3687a2"
+green = "#66cd66"
+magenta = "#ff0086"
+red = "#ff0007"
+white = "#ffffff"
+yellow = "#ffae00"
 
 [colors.normal]
-black = "#073642"
-blue = "#268bd2"
-cyan = "#2aa198"
-green = "#859900"
-magenta = "#d33682"
-red = "#dc322f"
-white = "#eee8d5"
-yellow = "#b58900"
+black = "#000000"
+blue = "#0086d2"
+cyan = "#2b6ba2"
+green = "#22a21f"
+magenta = "#ff0086"
+red = "#d40000"
+white = "#ffffff"
+yellow = "#fd8900"
 
 [font]
 size = 16.0
 
 [font.bold]
-family = "Inconsolata"
-style = "Bold"
+family = "Terminus (TTF)"
 
 [font.glyph_offset]
 x = 0
 y = 0
 
 [font.italic]
-family = "Inconsolata"
-style = "Italic"
+family = "Terminus (TTF)"
+#style = "Italic"
 
 [font.normal]
-family = "Inconsolata"
-style = "Regular"
+family = "Terminus (TTF)"
+#style = "Regular"
 
 [font.offset]
 x = 0
@@ -55,4 +59,4 @@ history = 10000
 multiplier = 3
 
 [window]
-decorations = "none"
+# decorations = "none"
