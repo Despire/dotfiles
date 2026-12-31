@@ -36,19 +36,20 @@ yellow = "#fd8900"
 size = 16.0
 
 [font.bold]
-family = "Terminus (TTF)"
+family = "Inconsolata"
+style = "Bold"
 
 [font.glyph_offset]
 x = 0
 y = 0
 
 [font.italic]
-family = "Terminus (TTF)"
-#style = "Italic"
+family = "Inconsolata"
+style = "Italic"
 
 [font.normal]
-family = "Terminus (TTF)"
-#style = "Regular"
+family = "Inconsolata"
+style = "Regular"
 
 [font.offset]
 x = 0
