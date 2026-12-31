@@ -7,7 +7,80 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-  "theme": "acme",
+  "markdown_preview": {
+    "heading_font_weight": 500.0
+  },
+  "use_display_p3": false,
+  "edit_predictions": {
+    "provider": "none"
+  },
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "hide_root": false,
+    "sticky_scroll": true,
+    "git_status_indicator": false,
+    "diagnostic_badges": false,
+    "scrollbar": {
+      "horizontal_scroll": true,
+      "show": "never"
+    },
+    "bold_folder_labels": true,
+    "auto_fold_dirs": true,
+    "starts_open": true,
+    "auto_reveal_entries": true,
+    "git_status": true,
+    "folder_indicator": "icon",
+    "file_icons": true,
+    "entry_spacing": "standard",
+    "default_width": 240.0,
+    "dock": "right"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "threads_sidebar": {
+      "position": "left"
+    },
+    "terminal_init_command": "",
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "cargo": {
+          "extraEnv": {}
+        },
+        "rustfmt": {},
+        "rust": {
+          "analyzerTargetDir": "target/analyzer"
+        }
+      }
+    }
+  },
+  "buffer_line_height": {
+    "custom": 1.0
+  },
+  "buffer_font_weight": 500.0,
+  "ui_font_weight": 500.0,
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "theme": {
+    "mode": "light",
+    "light": "despire_orange_summer",
+    "dark": "Ayu Dark"
+  },
   "disable_ai": true,
   "enable_language_server": true,
   "show_edit_predictions": false,
@@ -15,8 +88,9 @@
   "inline_code_actions": false,
   "cursor_blink": false,
   "vim_mode": true,
-  "ui_font_size": 14,
-  "buffer_font_size": 14,
+  "ui_font_size": 15.0,
+  "buffer_font_size": 15.0,
+  "ui_font_family": "Inconsolata",
   "buffer_font_family": "Inconsolata",
   "soft_wrap": "editor_width",
   "tab_bar": {
@@ -26,12 +100,6 @@
   },
   "indent_guides": {
     "enabled": false
-  },
-  "notification_panel": {
-    "dock": "left"
-  },
-  "features": {
-    "edit_prediction_provider": "none"
   },
   "git": {
     "git_gutter": "tracked_files",
@@ -47,9 +115,10 @@
     "metrics": false
   },
   "terminal": {
+    "font_weight": 500.0,
     "dock": "right",
     "font_family": "Inconsolata",
-    "font_size": 14
+    "font_size": 15.0
   },
   "gutter": {
     "line_numbers": false
